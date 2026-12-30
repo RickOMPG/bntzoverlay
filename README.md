@@ -4,7 +4,7 @@ Overlay leve para iRacing, do time BNTZ.
 
 ## Instalar
 
-1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.29/BNTZOverlay.exe) (versão 0.29).
+1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.31/BNTZOverlay.exe) (versão 0.31).
 2. Coloque em uma pasta sua, por exemplo `Documentos\BNTZ Overlay`, e abra.
 3. Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e em "Executar assim mesmo". O programa não tem assinatura digital paga.
 
