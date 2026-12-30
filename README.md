@@ -4,11 +4,13 @@ Overlay leve para iRacing, do time BNTZ.
 
 ## Instalar
 
-1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.22/BNTZOverlay.exe) (versão 0.22).
+1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.29/BNTZOverlay.exe) (versão 0.29).
 2. Coloque em uma pasta sua, por exemplo `Documentos\BNTZ Overlay`, e abra.
 3. Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e em "Executar assim mesmo". O programa não tem assinatura digital paga.
 
 Deixe o iRacing em janela sem borda (borderless).
+
+Para o radar mostrar os lados já na largada, feche o iRacing, abra os ajustes do radar no app e ligue "Avisar os lados já na largada".
 
 ## Atualizar
 
