@@ -4,7 +4,7 @@ Overlay leve para iRacing, do time BNTZ.
 
 ## Instalar
 
-1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.36/BNTZOverlay.exe) (versão 0.36).
+1. [Baixe o BNTZOverlay.exe](https://github.com/RickOMPG/bntzoverlay/raw/main/versoes/0.38/BNTZOverlay.exe) (versão 0.38).
 2. Coloque em uma pasta sua, por exemplo `Documentos\BNTZ Overlay`, e abra.
 3. Se aparecer "O Windows protegeu o computador", clique em "Mais informações" e em "Executar assim mesmo". O programa não tem assinatura digital paga.
 
@@ -15,6 +15,10 @@ Para o radar mostrar os lados já na largada, feche o iRacing, abra os ajustes d
 ## Usar na live (OBS)
 
 Na tela "Transmissão", copie o link do widget e cole em uma fonte "Navegador" do OBS. Há widgets só para a live: mapa da pista, cartão do piloto, disputa e molduras para a câmera, deitada e em pé.
+
+## Garage 61
+
+Na tela "Geral", ligue a sua conta com um código de acesso pessoal. As suas sessões de lá aparecem em "Sessões" e as estatísticas do time em "Equipe". O app só lê os dados; para enviar voltas, deixe o agente do Garage 61 aberto.
 
 ## Atualizar
 
